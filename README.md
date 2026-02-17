@@ -27,5 +27,5 @@ Currently working on DentalGenie web app and a Sports betting mobile app. Both u
 Fun Fact:
 - I prefer working in office. If I have a question I want to go over and ask it.
 - I prefer working longer hours in office than taking my work home.
-- I played basketball semi professionally and Overwatch professionally.
+- I played Basketball semi professionally and Overwatch professionally. I also played club level Volleyball.
 - I ask a billion questions, bare with me while I learn.
